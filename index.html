@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Luke Murphy - Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-md navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Luke Murphy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <div class="navbar-nav ms-auto">
+                    <a class="nav-link" href="#about">About</a>
+                    <a class="nav-link" href="#education">Education</a>
+                    <a class="nav-link" href="#projects">Projects</a>
+                    <a class="nav-link" href="#experience">Experience</a>
+                    <a class="nav-link" href="#skills">Skills</a>
+                    <a class="nav-link" href="#contact">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <header id="home" class="text-center">
+        <img src="profile.svg" alt="Profile photo placeholder" class="rounded-circle" width="130" height="130">
+        <h1 class="mt-3">Luke Murphy</h1>
+        <p>Fourth Year Computing Student | TU Dublin</p>
+        <a href="#projects" class="btn btn-primary">My Projects</a>
+    </header>
+    <main class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>I am a computing student at TU Dublin studying software development. I am interested in programming, cloud computing and IT systems. I enjoy working on practical projects and learning new technologies.</p>
+        </section>
+        <section id="education">
+            <h2>Education</h2>
+            <h3 class="h5">TU Dublin - Tallaght</h3>
+            <p>Computing - Software Development</p>
+            <label for="search" class="form-label">Search module grades</label>
+            <input id="search" class="form-control mb-3" oninput="searchModules()" placeholder="Enter module name">
+            <div class="table-responsive">
+                <table class="table table-striped table-bordered">
+                    <thead><tr><th>Module</th><th>Grade</th></tr></thead>
+                    <tbody id="modules">
+                        <tr><td>Software Development 1</td><td>A</td></tr>
+                        <tr><td>Software Development 2</td><td>C</td></tr>
+                        <tr><td>Software Development 3</td><td>C</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <p id="moduleCount" role="status">3 modules shown</p>
+        </section>
+        <section id="projects">
+            <h2>College Projects</h2>
+            <label for="category" class="form-label">Filter by category</label>
+            <select id="category" class="form-select mb-3" onchange="filterProjects()">
+                <option value="all">All projects</option>
+                <option value="web">Web development</option>
+                <option value="cloud">Cloud computing</option>
+                <option value="systems">IT systems</option>
+            </select>
+            <div class="row g-3">
+                <div class="col-md-4 project web">
+                    <div class="card h-100"><div class="card-body">
+                        <h3 class="h5">Inventory Management Website</h3>
+                        <p>A website for managing stock, editing items and reordering products.</p>
+                        <span class="badge text-bg-secondary">HTML, CSS, JavaScript</span>
+                    </div></div>
+                </div>
+                <div class="col-md-4 project cloud">
+                    <div class="card h-100"><div class="card-body">
+                        <h3 class="h5">AWS Café Project</h3>
+                        <p>Worked with AWS services to explore scalable and highly available cloud infrastructure.</p>
+                        <span class="badge text-bg-secondary">AWS, EC2, S3</span>
+                    </div></div>
+                </div>
+                <div class="col-md-4 project systems">
+                    <div class="card h-100"><div class="card-body">
+                        <h3 class="h5">Virtualisation and Storage</h3>
+                        <p>Set up TrueNAS and Rockstor virtual machines and explored storage performance.</p>
+                        <span class="badge text-bg-secondary">VirtualBox, TrueNAS</span>
+                    </div></div>
+                </div>
+            </div>
+            <p id="projectCount" class="mt-3" role="status">3 projects shown</p>
+        </section>
+        <section id="experience">
+            <h2>Work Experience</h2>
+            <p>Through college I have gained practical experience in web development, cloud services and virtual machines.</p>
+            <p>[Add work placement or employment details here.]</p>
+        </section>
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="row">
+                <div class="col-md-6"><h3 class="h5">Programming</h3><ul><li>Java</li><li>Python</li><li>HTML and CSS</li><li>JavaScript</li></ul></div>
+                <div class="col-md-6"><h3 class="h5">IT and Cloud</h3><ul><li>Linux</li><li>AWS</li><li>VirtualBox</li><li>TrueNAS and Rockstor</li></ul></div>
+            </div>
+        </section>
+        <section id="achievements">
+            <h2>Achievements</h2>
+            <ul class="list-group">
+                <li class="list-group-item">Achieved an A in Software Development 1.</li>
+                <li class="list-group-item">Completed practical AWS Academy labs.</li>
+                <li class="list-group-item">Configured TrueNAS and Rockstor storage systems.</li>
+            </ul>
+        </section>
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Location: Dublin, Ireland</p>
+            <p>Email: [Add email]</p>
+            <p>LinkedIn: [Add profile link]</p>
+            <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#contactModal">Contact Details</button>
+        </section>
+        <section id="hobbies">
+            <h2>Hobbies and Interests</h2>
+            <p>[Add your hobbies and interests here.]</p>
+        </section>
+    </main>
+    <footer class="bg-dark text-white text-center p-3">
+        <p>Luke Murphy | Portfolio 2026</p>
+        <a class="text-white" href="features.html">Website Features</a>
+    </footer>
+    <div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactTitle" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title h5" id="contactTitle">Contact Details</h2>
+                    <button class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body"><p>Luke Murphy</p><p>Email: [Add email]</p><p>Dublin, Ireland</p></div>
+                <div class="modal-footer"><button class="btn btn-secondary" data-bs-dismiss="modal">Close</button></div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
